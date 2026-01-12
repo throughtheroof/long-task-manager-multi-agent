@@ -383,4 +383,3 @@ For major architectural changes, please open an issue first to discuss the appro
 
 ---
 
-**Built with ❤️ for the long-horizon AI community**
